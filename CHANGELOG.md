@@ -2,6 +2,12 @@
 
 A brief description of what changes project contains
 
+## Dec 07, 2026
+
+#### v1.6.4
+
+- Fix: Updated `org.json:json` from 20260522 to 20260719 to resolve Snyk-reported vulnerability SNYK-JAVA-ORGJSON-22389193. No API or other dependency changes.
+
 ## Oct 26, 2026
 
 #### v1.6.3
