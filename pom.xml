@@ -11,6 +11,8 @@
     <url>https://contentstack.com</url>
 
     <properties>
+        <!-- Same as before for releases; the pull request check sets these to false -->
+        <maven.test.failure.ignore>true</maven.test.failure.ignore>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.sourceEncoding>UTF-8</project.reporting.sourceEncoding>
         <maven.compiler.source>1.8</maven.compiler.source>
@@ -164,7 +166,7 @@
                 <version>3.0.0-M5</version>
                 <configuration>
                     <reportsDirectory>${project.build.directory}/surefire-reports</reportsDirectory>
-                    <testFailureIgnore>true</testFailureIgnore>
+                    <testFailureIgnore>${maven.test.failure.ignore}</testFailureIgnore>
                 </configuration>
             </plugin>
             <plugin>

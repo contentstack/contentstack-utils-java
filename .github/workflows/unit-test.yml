@@ -17,4 +17,5 @@ jobs:
           java-version: '17'
           distribution: temurin
           cache: maven
-      - run: mvn --batch-mode test
+      # The build itself ignores failing tests (pom.xml); a check must not
+      - run: mvn --batch-mode test -Dmaven.test.failure.ignore=false
