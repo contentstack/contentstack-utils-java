@@ -6,7 +6,8 @@ A brief description of what changes project contains
 
 #### v1.6.4
 
-- Fix: Updated `org.json:json` from 20260522 to 20260719 to resolve Snyk-reported vulnerability SNYK-JAVA-ORGJSON-22389193. No API or other dependency changes.
+- Fix: Updated `org.json:json` from 20260522 to 20260719 to resolve Snyk-reported vulnerability SNYK-JAVA-ORGJSON-22389193. No API changes.
+- Fix: Updated `org.springframework:spring-web` from 7.0.9 to 7.0.12 to resolve SNYK-JAVA-ORGSPRINGFRAMEWORK-22727208, SNYK-JAVA-ORGSPRINGFRAMEWORK-22727191 and SNYK-JAVA-ORGSPRINGFRAMEWORK-22727152.
 
 ## Oct 26, 2026
 
